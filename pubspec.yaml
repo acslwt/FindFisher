@@ -1,0 +1,31 @@
+name: anglr_app
+description: Anglr — fishing spots, leaderboard & trips.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Design system fonts
+  google_fonts: ^6.2.1
+
+  # Navigation déclarative
+  go_router: ^14.2.0
+
+  # Carte OpenStreetMap
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Gestion d'état
+  flutter_riverpod: ^2.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
